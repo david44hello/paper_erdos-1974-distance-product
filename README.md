@@ -7,7 +7,7 @@
 **Preprint (Zenodo, v4):** [https://doi.org/10.5281/zenodo.25533772](https://doi.org/10.5281/zenodo.25533772)  
 **Preprint (Zenodo, v3):** [https://doi.org/10.5281/zenodo.25460964](https://doi.org/10.5281/zenodo.25460964)  
 **Preprint (Zenodo, v2.50):** [https://doi.org/10.5281/zenodo.24794951](https://doi.org/10.5281/zenodo.24794951) · **arXiv:** [2612.02528](https://arxiv.org/abs/2612.02528)  
-**Expanded Version (with further results):** [https://hexagonmath.org/2611.00701](https://hexagonmath.org/2611.00701) ([https://doi.org/10.5281/zenodo.24378911](https://doi.org/10.5281/zenodo.24378911))  
+**Expanded version (with further results), v3:** [https://hexagonmath.org/2611.00701](https://hexagonmath.org/2611.00701) · [https://mathpreprints.org/CKMQB.DHLCR](https://mathpreprints.org/CKMQB.DHLCR) · [https://doi.org/10.5281/zenodo.25542673](https://doi.org/10.5281/zenodo.25542673)  
 **Lean 4 Formalization (tag `v1.94`):** [https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean](https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean)  
 **Palomar Registration (4 targets on `v1.94`):** [https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1)  
 **Cryptographic Timestamps:** [https://github.com/david44hello/paper_erdos-1974-distance-product/tree/main/timestamps](https://github.com/david44hello/paper_erdos-1974-distance-product/tree/main/timestamps)
@@ -24,6 +24,7 @@ Lean 4 source: https://github.com/david44hello/paper_erdos-1974-distance-product
 
 - `paper/Goel_Erdos_1974_maximum_volume_v4.pdf` — Focused preprint (v4, 12 pages).
 - `paper/tex/` — Complete LaTeX source (`Goel_Erdos_1974_maximum_volume_v4.tex`, `inradius.tex`, `proof_guide_release.tex`, and `figures/`).
+- `paper/expanded/` — Expanded version (v3, 20 pages): `Goel_Erdos_1974_volume_expanded_v3.pdf` and its LaTeX source `Goel_Erdos_1974_volume_expanded_v3.tex`. The Lean statements cover its Sections 1 and 2, not Sections 3 and 4.
 - `lean/` — Lean 4 formalization with explicit mathematical hypotheses where indicated (byte-identical to tag `v1.94`). Its `README.md` explains what is proved, what it takes as given, and how to verify it.
 - `comparator/` — Independent Lean challenge statements and comparator configuration checking `lean/` (byte-identical to tag `v1.94`).
 - `SHA256SUMS` — SHA-256 checksums of all release files on this commit.
