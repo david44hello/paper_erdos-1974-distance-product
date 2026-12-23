@@ -1,39 +1,36 @@
 # Erdős's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d ≥ 2
 
-**Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** v5  
+**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** `v6` (2026-12-23)  
 **Permanent record:** https://mathpreprints.org/JBPEZ.ISRJV  
-**Preprint (Zenodo, latest version):** [https://doi.org/10.5281/zenodo.24378921](https://doi.org/10.5281/zenodo.24378921)  
-**Preprint (Zenodo, v5):** [https://doi.org/10.5281/zenodo.25549381](https://doi.org/10.5281/zenodo.25549381)  
-**Preprint (Zenodo, v4):** [https://doi.org/10.5281/zenodo.25533772](https://doi.org/10.5281/zenodo.25533772)  
-**Preprint (Zenodo, v3):** [https://doi.org/10.5281/zenodo.25460964](https://doi.org/10.5281/zenodo.25460964)  
-**Preprint (Zenodo, v2.50):** [https://doi.org/10.5281/zenodo.24794951](https://doi.org/10.5281/zenodo.24794951) · **arXiv:** [2612.02528](https://arxiv.org/abs/2612.02528)  
-**Expanded version (with further results), v4:** [https://hexagonmath.org/2611.00701](https://hexagonmath.org/2611.00701) · [https://mathpreprints.org/CKMQB.DHLCR](https://mathpreprints.org/CKMQB.DHLCR) · [https://doi.org/10.5281/zenodo.25549694](https://doi.org/10.5281/zenodo.25549694)  
-**Lean 4 Formalization (tag `v1.94`):** [https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean](https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean)  
-**Palomar Registration (4 targets on `v1.94`):** [https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1)  
-**Cryptographic Timestamps:** [https://github.com/david44hello/paper_erdos-1974-distance-product/tree/main/timestamps](https://github.com/david44hello/paper_erdos-1974-distance-product/tree/main/timestamps)
+**Preprint (Zenodo, v6):** https://doi.org/10.5281/zenodo.25582542  
+**All versions (Zenodo):** https://doi.org/10.5281/zenodo.24378921  
+**Hexagon Math:** https://hexagonmath.org/2611.00700
 
-## Summary
+## Abstract
 
-We consider the set of all points of R^d whose distances to n given points have product at most one. Erdős (1974) asks how large its volume can be. We show that in every dimension d >= 3, and for every integer n >= 1, this volume is at most that of the unit ball, with equality if and only if all n given points coincide (settling a weighted generalization as well, and ruling out the two-point counterexample in dimension 3 reported by Erdős in 1976). Our second theorem gives a sharp stability estimate in dimension 3: if such a set falls short of the maximal volume by a small fraction D, it still contains a ball of radius at least 1 - D - o(D) as D -> 0, uniformly in the number, weights, and positions of the points, with sharp coefficient 1.
+We consider the set of all points of $\mathbb{R}^d$ whose distances to $n$ given points have product at most one. Erdős (1974) asks how large its volume can be. We show that in every dimension $d \ge 3$, and for every integer $n \ge 1$, this volume is at most that of the unit ball. Equality holds only and exactly when all $n$ given points coincide. This completely answers Erdős's question; in the plane, the same statement is Pólya's theorem of 1928. In fact we settle a more general problem, with weighted points. In particular, two distinct points in dimension three always give less volume than the unit ball, which rules out the two-point counterexample reported in 1976. Our second theorem is a stability estimate in dimension three: if such a set falls short of the maximal volume by a small fraction $D$, it still contains a ball of radius at least $1 - D - o(D)$ as $D$ tends to zero, uniformly in the number, weights and positions of the points. The coefficient one is sharp.
 
 ## Lean 4 Verification
 
-Lean 4 source: https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean (checked with `lake comparator` using `nanoda` 0.4.32; Palomar entry `PALOMAR-2026-11-29-000144` v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1 registers 4 selected statements, for the two proofs of Theorem 1.1, the upper bound in Theorem 2.1, and its sharpness, on tag https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean ). 123 of 170 checked statements are proved unconditionally (including the sharpness in Theorem 2.1, and single proof steps stated from earlier steps), and 47 (including Theorem 1.1 and the upper bound in Theorem 2.1) are proved from cited facts (among them, for the first proof of Theorem 1.1 eight facts on flux, level surfaces, and isoperimetry, for its second proof six and for Theorem 2.1 seven facts on capacity and equilibrium measures, and for three statements on two marks Pólya's planar theorem, all with sources in the proof guide) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Of these 47 statements, one takes the upper bound in Theorem 2.1 as its input.
+Lean 4 source: https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean (checked with lake comparator using nanoda 0.4.32; Palomar entry PALOMAR-2026-11-29-000144 v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1 registers 4 selected statements, for the two proofs of Theorem 1.1, the upper bound in Theorem 2.1, and its sharpness, on tag https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean ). 123 of 170 checked statements are proved unconditionally (including the sharpness in Theorem 2.1, and single proof steps stated from earlier steps), and 47 (including Theorem 1.1 and the upper bound in Theorem 2.1) are proved from cited facts (among them, for the first proof of Theorem 1.1 eight facts on flux, level surfaces, and isoperimetry, for its second proof six and for Theorem 2.1 seven facts on capacity and equilibrium measures, and for three statements on two marks Pólya's planar theorem, all with sources in the proof guide) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Of these 47 statements, one takes the upper bound in Theorem 2.1 as its input.
 
 ## Contents
 
-- `paper/Goel_Erdos_1974_maximum_volume_v5.pdf` — Focused preprint (v5, 12 pages).
-- `paper/tex/` — Complete LaTeX source (`Goel_Erdos_1974_maximum_volume_v5.tex`, `inradius.tex`, `proof_guide_release.tex`, and `figures/`).
-- `paper/expanded/` — Expanded version (v4, 20 pages): `Goel_Erdos_1974_volume_expanded_v4.pdf` and its LaTeX source `Goel_Erdos_1974_volume_expanded_v4.tex`. The Lean statements cover its Sections 1 and 2, not Sections 3 and 4.
-- `lean/` — Lean 4 formalization with explicit mathematical hypotheses where indicated (byte-identical to tag `v1.94`). Its `README.md` explains what is proved, what it takes as given, and how to verify it.
-- `comparator/` — Independent Lean challenge statements and comparator configuration checking `lean/` (byte-identical to tag `v1.94`).
-- `SHA256SUMS` — SHA-256 checksums of all release files on this commit.
+- `paper/Goel_Erdos_1974_maximum_volume_v6.pdf`: the paper (v6, 13 pages).
+- `paper/Goel_Erdos_1974_maximum_volume_v6.tex`: its LaTeX source.
+- `paper/figures/before_after.pdf, paper/figures/inscribed_ball_width.pdf, paper/figures/deficit_ratio.pdf`: the figures.
+- `lean/` and `comparator/`: the Lean 4 formalization.
+- `paper/expanded/Goel_Erdos_1974_volume_expanded_v4.pdf`, `paper/expanded/Goel_Erdos_1974_volume_expanded_v4.tex`: our paper *Expanded Version of "Erdős's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d ≥ 2"* (v4), https://mathpreprints.org/CKMQB.DHLCR, https://doi.org/10.5281/zenodo.24378911, https://hexagonmath.org/2611.00701.
+- To check the Lean files: install Lean with [`elan`](https://github.com/leanprover/elan), then `cd lean && bash scripts/check.sh`.
+- `SHA256SUMS`: checksums of the files.
 
-## Rights
+Earlier versions remain available at their tags.
 
-- **Manuscript (`paper/`):** Copyright (C) Dave Goel 2026. All rights reserved.
-- **Lean 4 formalization and comparator code (`lean/`, `comparator/`):** Copyright (C) Dave Goel 2026. Licensed under the Apache License 2.0; see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+## License
+
+- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The Lean 4 files and the documentation of this repository: Copyright (C) Dave Goel 2026–now. Apache License, Version 2.0.
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
