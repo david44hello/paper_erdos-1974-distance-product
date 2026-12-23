@@ -11,7 +11,7 @@ Timestamp Status at a Glance
 - Proof Package Generated: 2026-12-23 03:10:46 UTC
 - Manifest (SHA256SUMS.txt) SHA-256: 4e684d4ce9c5e74b70db8d349524c374b23ec8ed6dd4331cc87c3bba33e8d001
 - RFC 3161 Trusted Timestamp (Instant UTC): VERIFIED — 2026-12-23 03:10:45 UTC (signed by DigiCert, serial 0x8549753C18D62FB3E97A9468EF4EC26C; verified locally with OpenSSL against system CA root bundle)
-- OpenTimestamps (Bitcoin Blockchain): Pending Bitcoin confirmation — submitted 2026-12-23 03:10 UTC (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- OpenTimestamps (Bitcoin Blockchain): Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC (block hash 00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f; cryptographically verified merkle root)
 
 Certified Files & Exact SHA-256 Fingerprints
 --------------------------------------------
@@ -24,8 +24,8 @@ Cryptographic Proof Files in This Folder
 ----------------------------------------
 - RFC 3161 (.tsr): SHA256SUMS.txt.tsr certifies SHA256SUMS.txt (SHA-256 4e684d4ce9c5e74b70db8d349524c374b23ec8ed6dd4331cc87c3bba33e8d001) at 2026-12-23 03:10:45 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
 - RFC 3161 (.tsr): Goel_Erdos_1974_volume_expanded_v4.pdf.tsr certifies Goel_Erdos_1974_volume_expanded_v4.pdf (SHA-256 d837c5facd9a7afe29173a1b49005ae89c880ceb96333cd517cdddcd5610e3d0) at 2026-12-23 03:10:45 UTC via DigiCert (http://timestamp.digicert.com), status: VERIFIED.
-- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 4e684d4ce9c5e74b70db8d349524c374b23ec8ed6dd4331cc87c3bba33e8d001) — Pending Bitcoin confirmation — submitted 2026-12-23 03:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
-- OpenTimestamps (.ots): Goel_Erdos_1974_volume_expanded_v4.pdf.ots certifies Goel_Erdos_1974_volume_expanded_v4.pdf (SHA-256 d837c5facd9a7afe29173a1b49005ae89c880ceb96333cd517cdddcd5610e3d0) — Pending Bitcoin confirmation — submitted 2026-12-23 03:10 UTC (calendars: https://alice.btc.calendar.opentimestamps.org, https://bob.btc.calendar.opentimestamps.org, https://btc.calendar.catallaxy.com, https://finney.calendar.eternitywall.com).
+- OpenTimestamps (.ots): SHA256SUMS.txt.ots certifies SHA256SUMS.txt (SHA-256 4e684d4ce9c5e74b70db8d349524c374b23ec8ed6dd4331cc87c3bba33e8d001) — Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC (block 00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f).
+- OpenTimestamps (.ots): Goel_Erdos_1974_volume_expanded_v4.pdf.ots certifies Goel_Erdos_1974_volume_expanded_v4.pdf (SHA-256 d837c5facd9a7afe29173a1b49005ae89c880ceb96333cd517cdddcd5610e3d0) — Confirmed in Bitcoin block #981266 at 2026-12-23 03:27:48 UTC (block 00000000000000000001118e625798739d6bf92997c739150efb7bcf7092157f).
 
 Public Links & Third-Party Web Archives
 ---------------------------------------
