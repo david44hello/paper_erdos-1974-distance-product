@@ -10,13 +10,13 @@
 \newtheorem{theorem}{Theorem}
 \newcommand{\R}{\mathbb R}
 \newcommand{\vol}{\operatorname{vol}_d}
-\title{Expanded Version of \textquotedblleft{}Erd\H{o}s's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in $d\ge2$\textquotedblright{}}
+\title{\vspace{-38pt}Expanded Version of \textquotedblleft{}Erd\H{o}s's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in $d\ge2$\textquotedblright{}}
 \author{Dave Goel}
 \date{\small \href{https://doi.org/10.5281/zenodo.24378912}{November 19, 2026}\textsuperscript{\normalfont 1} \textperiodcentered{} \href{https://mathpreprints.org/CKMQB.DHLCR}{mathpreprints.org/CKMQB.DHLCR}}
 \begin{document}
-\maketitle
+\maketitle\vspace{-18pt}
 
-\noindent{\small\textbf{NOTE:} This is an expanded version of the more focused article~\cite{short}: \mbox{\url{https://hexagonmath.org/2611.00700}}}\par\medskip
+\noindent{\small\textbf{NOTE:} This is an expanded version of the more focused article~\cite{short}: \mbox{\url{https://hexagonmath.org/2611.00700}}}\par\smallskip
 
 \begin{abstract}
 We consider the set of all points of $\R^d$ whose distances to $n$ given
@@ -54,7 +54,7 @@ of the region of two nearby points.\footnotemark[2]
 \item \textbf{2026-11-25, 21:30 UTC} --- v2.40: \href{https://doi.org/10.5281/zenodo.24543869}{doi:10.5281/zenodo.24543869}
 \item \textbf{2026-12-03, 20:07 UTC} --- v2.50: \href{https://doi.org/10.5281/zenodo.24794946}{doi:10.5281/zenodo.24794946}
 \item \textbf{2026-12-22, 20:48 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25542673}{doi:10.5281/zenodo.25542673} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/expanded-v3}{GitHub v3}
-\item \textbf{2026-12-23, 02:52 UTC} --- v4: \href{https://doi.org/10.5281/zenodo.25549694}{doi:10.5281/zenodo.25549694} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/expanded-v4}{GitHub v4}
+\item \textbf{2026-12-23, 03:10 UTC} --- v4: \href{https://doi.org/10.5281/zenodo.25549694}{doi:10.5281/zenodo.25549694} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/expanded-v4}{GitHub v4}
 \end{itemize}}
 \footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Palomar entry \texttt{PALOMAR-2026-11-29-000144} v1 at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1} registers 4 selected statements, for the two proofs of Theorem 1, the upper bound in Theorem 2, and its sharpness, on tag \url{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean} ). 123 of 170 checked statements are proved unconditionally (including the sharpness in Theorem~2, and single proof steps stated from earlier steps), and 47 (including Theorem~1 and the upper bound in Theorem~2) are proved from cited facts (among them, for the first proof of Theorem~1 eight facts on flux, level surfaces, and isoperimetry, for its second proof six and for Theorem~2 seven facts on capacity and equilibrium measures, and for three statements on two marks P\'olya's planar theorem, all with sources in the proof guide~\cite{proofguide}) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Of these 47 statements, one takes the upper bound in Theorem~2 as its input. The results of Sections~3 and~4, among them Theorems~3 and~4, are not formalized in Lean.}
 \setcounter{footnote}{2}
