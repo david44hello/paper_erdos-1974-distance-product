@@ -1,9 +1,10 @@
 # Erdős's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d ≥ 2
 
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** v4  
+**Version:** v5  
 **Permanent record:** https://mathpreprints.org/JBPEZ.ISRJV  
 **Preprint (Zenodo, latest version):** [https://doi.org/10.5281/zenodo.24378921](https://doi.org/10.5281/zenodo.24378921)  
+**Preprint (Zenodo, v5):** [https://doi.org/10.5281/zenodo.25549381](https://doi.org/10.5281/zenodo.25549381)  
 **Preprint (Zenodo, v4):** [https://doi.org/10.5281/zenodo.25533772](https://doi.org/10.5281/zenodo.25533772)  
 **Preprint (Zenodo, v3):** [https://doi.org/10.5281/zenodo.25460964](https://doi.org/10.5281/zenodo.25460964)  
 **Preprint (Zenodo, v2.50):** [https://doi.org/10.5281/zenodo.24794951](https://doi.org/10.5281/zenodo.24794951) · **arXiv:** [2612.02528](https://arxiv.org/abs/2612.02528)  
@@ -22,8 +23,8 @@ Lean 4 source: https://github.com/david44hello/paper_erdos-1974-distance-product
 
 ## Contents
 
-- `paper/Goel_Erdos_1974_maximum_volume_v4.pdf` — Focused preprint (v4, 12 pages).
-- `paper/tex/` — Complete LaTeX source (`Goel_Erdos_1974_maximum_volume_v4.tex`, `inradius.tex`, `proof_guide_release.tex`, and `figures/`).
+- `paper/Goel_Erdos_1974_maximum_volume_v5.pdf` — Focused preprint (v5, 12 pages).
+- `paper/tex/` — Complete LaTeX source (`Goel_Erdos_1974_maximum_volume_v5.tex`, `inradius.tex`, `proof_guide_release.tex`, and `figures/`).
 - `paper/expanded/` — Expanded version (v3, 20 pages): `Goel_Erdos_1974_volume_expanded_v3.pdf` and its LaTeX source `Goel_Erdos_1974_volume_expanded_v3.tex`. The Lean statements cover its Sections 1 and 2, not Sections 3 and 4.
 - `lean/` — Lean 4 formalization with explicit mathematical hypotheses where indicated (byte-identical to tag `v1.94`). Its `README.md` explains what is proved, what it takes as given, and how to verify it.
 - `comparator/` — Independent Lean challenge statements and comparator configuration checking `lean/` (byte-identical to tag `v1.94`).
