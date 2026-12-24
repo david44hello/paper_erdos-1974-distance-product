@@ -1,24 +1,28 @@
 # Erdős's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d ≥ 2
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v6` (2026-12-23)  
+**Version:** `v7` (2026-12-24)  
 **Permanent record:** https://mathpreprints.org/JBPEZ.ISRJV  
-**Preprint (Zenodo, v6):** https://doi.org/10.5281/zenodo.25582542  
+**Preprint (Zenodo, v7):** https://doi.org/10.5281/zenodo.25610588  
 **All versions (Zenodo):** https://doi.org/10.5281/zenodo.24378921  
 **Hexagon Math:** https://hexagonmath.org/2611.00700
 
 ## Abstract
 
-We consider the set of all points of $\mathbb{R}^d$ whose distances to $n$ given points have product at most one. Erdős (1974) asks how large its volume can be. We show that in every dimension $d \ge 3$, and for every integer $n \ge 1$, this volume is at most that of the unit ball. Equality holds only and exactly when all $n$ given points coincide. This completely answers Erdős's question; in the plane, the same statement is Pólya's theorem of 1928. In fact we settle a more general problem, with weighted points. In particular, two distinct points in dimension three always give less volume than the unit ball, which rules out the two-point counterexample reported in 1976. Our second theorem is a stability estimate in dimension three: if such a set falls short of the maximal volume by a small fraction $D$, it still contains a ball of radius at least $1 - D - o(D)$ as $D$ tends to zero, uniformly in the number, weights and positions of the points. The coefficient one is sharp.
+We consider the set of all points of $\mathbb{R}^d$ whose distances to $n$ given points have product at most one. Erdős (1974) asks how large its volume can be. We show that in every dimension $d \ge 3$, and for every integer $n \ge 1$, this volume is at most that of the unit ball. Equality holds only and exactly when all $n$ given points coincide. This completely answers Erdős's question; in the plane, the same statement is Pólya's theorem of 1928. In fact we settle a more general problem, with weighted points. Our theorem also shows that the two-point counterexample in dimension three, reported by Erdős in 1976 and repeated in 2018 and 2026, cannot exist. Our second theorem is a stability estimate in dimension three: if such a set falls short of the maximal volume by a small fraction $D$, it still contains a ball of radius at least $1 - D - o(D)$ as $D$ tends to zero, uniformly in the number, weights and positions of the points. The coefficient one is sharp.
 
 ## Lean 4 Verification
 
 Lean 4 source: https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean (checked with lake comparator using nanoda 0.4.32; Palomar entry PALOMAR-2026-11-29-000144 v1 at https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1 registers 4 selected statements, for the two proofs of Theorem 1.1, the upper bound in Theorem 2.1, and its sharpness, on tag https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean ). 123 of 170 checked statements are proved unconditionally (including the sharpness in Theorem 2.1, and single proof steps stated from earlier steps), and 47 (including Theorem 1.1 and the upper bound in Theorem 2.1) are proved from cited facts (among them, for the first proof of Theorem 1.1 eight facts on flux, level surfaces, and isoperimetry, for its second proof six and for Theorem 2.1 seven facts on capacity and equilibrium measures, and for three statements on two marks Pólya's planar theorem, all with sources in the proof guide) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Of these 47 statements, one takes the upper bound in Theorem 2.1 as its input.
 
+Theorem numbers as in version 7 of the paper.
+
+Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_erdos-1974-distance-product/
+
 ## Contents
 
-- `paper/Goel_Erdos_1974_maximum_volume_v6.pdf`: the paper (v6, 13 pages).
-- `paper/Goel_Erdos_1974_maximum_volume_v6.tex`: its LaTeX source.
+- `paper/Goel_Erdos_1974_maximum_volume_v7.pdf`: the paper (v7, 13 pages).
+- `paper/Goel_Erdos_1974_maximum_volume_v7.tex`: its LaTeX source.
 - `paper/figures/before_after.pdf, paper/figures/inscribed_ball_width.pdf, paper/figures/deficit_ratio.pdf`: the figures.
 - `lean/` and `comparator/`: the Lean 4 formalization.
 - `paper/expanded/Goel_Erdos_1974_volume_expanded_v4.pdf`, `paper/expanded/Goel_Erdos_1974_volume_expanded_v4.tex`: our paper *Expanded Version of "Erdős's 1974 distance-product volume problem resolved: the ball is always the unique maximizer in d ≥ 2"* (v4), https://mathpreprints.org/CKMQB.DHLCR, https://doi.org/10.5281/zenodo.24378911, https://hexagonmath.org/2611.00701.

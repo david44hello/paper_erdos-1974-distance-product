@@ -37,9 +37,9 @@ Equality holds only and exactly when all $n$ given points coincide.
 This completely answers Erd\H{o}s's question; in the plane, the same
 statement is P\'olya's theorem of 1928.
 In fact we settle a more general problem, with weighted points.
-In particular, two distinct points in dimension three always give less
-volume than the unit ball, which rules out the two-point counterexample
-reported in 1976.
+Our theorem also shows that the two-point counterexample in dimension
+three, reported by Erd\H{o}s in 1976 and repeated in 2018 and 2026,
+cannot exist.
 Our second theorem is a stability estimate in dimension
 three: if such a set falls short of the maximal volume by a small
 fraction $D$, it still contains a ball of radius at least $1-D-o(D)$ as
@@ -56,9 +56,10 @@ The coefficient one is sharp.\footnotemark[2]
 \item \textbf{2026-12-22, 16:08 UTC} --- v4: \href{https://doi.org/10.5281/zenodo.25533772}{doi:10.5281/zenodo.25533772} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v4}{GitHub v4}
 \item \textbf{2026-12-23, 02:28 UTC} --- v5: \href{https://doi.org/10.5281/zenodo.25549381}{doi:10.5281/zenodo.25549381} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v5}{GitHub v5}
 \item \textbf{2026-12-23, 22:30 UTC} --- v6: \href{https://doi.org/10.5281/zenodo.25582542}{doi:10.5281/zenodo.25582542} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v6}{GitHub v6}
+\item \textbf{2026-12-24, 19:05 UTC} --- v7: \href{https://doi.org/10.5281/zenodo.25610588}{doi:10.5281/zenodo.25610588} $\cdot$ \href{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v7}{GitHub v7}
 \end{itemize}
 Expanded version, with further results~\cite{expanded}: \url{https://hexagonmath.org/2611.00701}}
-\footnotetext[2]{\raggedright Lean~4 source: \url{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Palomar entry \texttt{PALOMAR-2026-11-29-000144} v1 at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-11-29-000144&version=1} registers 4 selected statements, for the two proofs of Theorem 1.1, the upper bound in Theorem 2.1, and its sharpness, on tag \url{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/v1.94/lean} ). 123 of 170 checked statements are proved unconditionally (including the sharpness in Theorem~2.1, and single proof steps stated from earlier steps), and 47 (including Theorem~1.1 and the upper bound in Theorem~2.1) are proved from cited facts (among them, for the first proof of Theorem~1.1 eight facts on flux, level surfaces, and isoperimetry, for its second proof six and for Theorem~2.1 seven facts on capacity and equilibrium measures, and for three statements on two marks P\'olya's planar theorem, all with sources in the proof guide~\cite{proofguide}) passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Of these 47 statements, one takes the upper bound in Theorem~2.1 as its input.}
+\footnotetext[2]{\raggedright Lean~4 source: \mathchardef\UrlBigBreakPenalty=10000 \url{https://github.com/david44hello/paper_erdos-1974-distance-product/tree/main/lean}}
 \setcounter{footnote}{2}
 
 \section{The volume problem}
@@ -117,7 +118,7 @@ Fully resolved for all $d\ge2$ and $n\ge1$: the maximum is $\omega_d$, attained 
 \midrule
 \multicolumn{2}{@{}p{\linewidth}@{}}{\emph{Can two distinct marks in dimension three give more volume than the unit ball?}}\\[.3em]
 Erd\H{o}s mentioned a counterexample found by Piranian, without details~\cite[\S4]{erdos}. &
-No. Every pair of distinct marks gives volume strictly less than $4\pi/3$ (Theorem~\ref{thm:volume}).\\
+No. Every pair of distinct marks gives volume strictly less than $4\pi/3$ (Theorem~\ref{thm:volume}). The reported counterexample does not exist.\\
 \bottomrule
 \end{tabularx}
 \end{table}
@@ -147,8 +148,10 @@ ball, so two marks are the first case in which the placement matters.
 
 In 1976, Erd\H{o}s reported that Piranian had found a two-point counterexample to the claim that the unit ball maximizes volume in three dimensions~\cite[\S4, pp.~350--351]{erdos}.
 Erd\H{o}s gave neither the configuration nor a volume calculation.
-The report is also mentioned in~\cite[Problem~4.23, p.~79]{hayman} and~\cite[\S1.1, p.~1]{ferudun}.
-Theorem~\ref{thm:volume} rules out such a counterexample: in its proof, we show that every pair of distinct marks gives volume strictly less than $4\pi/3$, the volume attained when the two marks coincide.
+That report is incorrect: the counterexample cannot possibly exist. In the proof of Theorem~\ref{thm:volume}, we show that every pair of distinct marks gives volume strictly less than $4\pi/3$, the volume attained when the two marks coincide.
+We know of no publication before the present paper that explicitly corrected Erd\H{o}s's report.
+Hayman and Lingham repeated the report in 2018~\cite[Problem~4.23, p.~79]{hayman}.
+Ferudun repeated it in 2026, in a summary of Hayman and Lingham's Problem~4.23~\cite[\S1.1, p.~1]{ferudun}.
 
 Problem~4.23 asks a second question as well: whether $E$, when it is
 connected, lies in a ball of radius two. Ferudun answered that covering
@@ -787,7 +790,9 @@ supremum over $0<D\le h$ is at least one. This proves Theorem~\ref{thm:radius}. 
 \section*{Discussion}
 Extending P\'olya's planar theorem, we proved that in every dimension
 $d\ge3$ the largest possible volume of the region is that of the unit
-ball, attained only when all marks coincide. We generalized this result to weighted marks. In particular, every pair of distinct marks in dimension three gives strictly
+ball, attained only when all marks coincide. We generalized this result to weighted marks. Our proof
+corrects Erd\H{o}s's 1976 report of a two-point counterexample in three
+dimensions by showing that every pair of distinct marks gives strictly
 less volume than the unit ball.
 In three dimensions we also showed that, as the volume approaches its
 maximum, the worst possible fractional loss of inradius agrees to first
